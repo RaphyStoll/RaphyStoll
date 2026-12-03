@@ -1,234 +1,247 @@
 # Raphael Ferreira
 
-**DevSecOps, Infrastructure & Backend | Étudiant @ 42 Lausanne**
+**Fullstack developer · 42 Lausanne · One foot in infrastructure, DevOps and cybersecurity**
 
 <p align="left">
-  <a href="https://github.com/RaphyStoll/RaphyStoll/blob/main/README_fr.md">🇫🇷 Français</a> • 
+  <a href="https://github.com/RaphyStoll/RaphyStoll/blob/main/README_fr.md">🇫🇷 Français</a> •
   <a href="https://github.com/RaphyStoll">🇬🇧 English</a>
 </p>
 
 ---
 
-### Recherche de Stage (Disponible immédiatement)
+### About
 
-Je suis actuellement à la recherche d'un **stage de 6 mois minimum** sur l'axe Lausanne-Genève.
+I'm a fullstack developer with a strong taste for what happens underneath the application:
+infrastructure, deployment and security. I like understanding a system end to end, from the
+interface down to the server that runs it.
 
-- **Priorités** : 1. DevSecOps | 2. Infrastructure/SysAdmin | 3. Backend.
-- **Le plus important pour moi** : Le challenge technique. Je ne suis pas fermé à d'autres domaines
-  si le projet est techniquement stimulant.
+Before software, I spent 10 years between field work (Swiss CFC as an electrician) and
+administrative management. That left me with rigour and a very concrete view of business needs,
+which I then carried over into code through the **42 Lausanne** curriculum.
 
----
+The way I build is simple and iterative:
 
-### À propos de mon parcours
+1. _Make it work_ (prototype and tests)
+2. _Make it clean_ (refactoring)
+3. _Make it fast_ (optimisation)
 
-Fort de 10 ans d'expérience alliant expertise technique de terrain (CFC d'Électricien) et gestion
-administrative, j'ai acquis une grande rigueur et une vision très concrète des besoins business.
-Aujourd'hui, je transpose cette maturité vers l'informatique grâce au cursus exigeant de **42
-Lausanne**, où j'achève actuellement le tronc commun.
-
-Ma philosophie de développement est simple et itérative :
-
-1. _Make it work_ (Prototype & Tests)
-2. _Make it clean_ (Refactoring)
-3. _Make it fast_ (Optimisations).
-
-_Fun fact : Passionné de nature, d'aquariophilie et de terrariophilie, j'aime créer des écosystèmes
-équilibrés... aussi bien dans la vraie vie que dans mes architectures logicielles !_
+_Fun fact: I'm into nature, aquariums and terrariums, so I enjoy building balanced ecosystems...
+in real life as much as in my software architectures!_
 
 ---
 
-### Stack Technique & Outils
+### Tech stack
 
-**Langages & Développement**
-[![Languages](https://skillicons.dev/icons?i=c,cpp,python,django,postgres,sqlite&theme=dark)](https://skillicons.dev)
-<br>_En cours d'apprentissage / Veille : Rust, PHP._
+**Web & fullstack**
 
-**DevSecOps, Système & Infra**
-[![DevOps](https://skillicons.dev/icons?i=docker,git,githubactions,linux,apple,bash,vim&theme=dark)](https://skillicons.dev)
-<br>_Outils complémentaires : Systemd, CI/CD, Prometheus, Grafana, Uptime Kuma._
+[![Web](https://skillicons.dev/icons?i=php,ts,nestjs,react,python,django,postgres&theme=dark)](https://skillicons.dev)
 
----
+**Systems, infrastructure & DevOps**
 
-### Projets Phares & Expérience
+[![System](https://skillicons.dev/icons?i=c,cpp,docker,linux,bash,git,githubactions,vim&theme=dark)](https://skillicons.dev)
 
-#### Projets 42 & Ingénierie
-
-- **[cub3d](Lien_vers_ton_repo_cubhttps://github.com/RaphyStoll/cub3D3d)** : Création d'un moteur 3D
-  (Raycasting).
-  - _Challenge technique_ : Développement d'un parser audio `.wav` à la main avec OpenAL, gestion de
-    l'Anti-Aliasing. J'ai dû acquérir des notions d'ingénierie son pour comprendre et manipuler les
-    plages binaires (Mono, Stéréo, 5.1, 7.1).
-- **[Inception](https://github.com/RaphyStoll/Inception)** : Virtualisation de réseau avec Docker.
-  Mise en place d'une infrastructure complète (Nginx, WordPress, MariaDB) dans des conteneurs
-  isolés. Un projet qui confirme mon attrait pour le DevOps.
-
-#### Infrastructure & Open Source
-
-- **Homelab Personnel** : Déploiement, sécurisation et monitoring de mes propres services.
-- **Contributions Communautaires** :
-  - Modification d'un testeur `minishell` pour intégrer des logs détaillés (au-delà du simple
-    OK/KO).
-  - Rédaction d'un tutoriel de sécurisation initiale de VPS (changement de port SSH, création
-    d'utilisateurs, gestion des droits).
+_Also: CI/CD, systemd, Prometheus, Grafana, Uptime Kuma._
 
 ---
 
-### Accès rapide à mes projets
+### Experience & featured projects
 
-Pour faciliter la navigation, j'ai organisé mes dépôts en quatre catégories distinctes. Cliquez sur
-la section qui vous intéresse pour en explorer le contenu :
+#### At work
+
+- **Multi-stack fullstack development**: I switch stack from one project to the next, between PHP,
+  Python/Django and React.
+- **PHP to NestJS + React rewrite**: I took over part of an existing PHP application and rebuilt it
+  with a NestJS API and a React front end.
+
+#### 42 projects
+
+- **[Webserv](https://github.com/RaphyStoll/webserv)**: an HTTP server in C++98 written from scratch, modelled on NGINX.
+- **[cub3d](https://github.com/AzraeDomilite/cub3D)**: a 3D raycasting engine.
+  - _Technical challenge_: a hand-written `.wav` audio parser on top of OpenAL, plus anti-aliasing.
+    I had to pick up some sound engineering to handle the binary layouts (mono, stereo, 5.1, 7.1).
+- **[Inception](https://github.com/RaphyStoll/Inception)**: a complete infrastructure (Nginx, WordPress, MariaDB) in isolated
+  Docker containers. The project that confirmed my interest in DevOps.
+
+#### Infrastructure, security & open source
+
+- **Personal homelab**: deploying, securing and monitoring my own services.
+- **[VPS hardening tutorial](https://github.com/RaphyStoll/vps_tuto)** (in French): changing the SSH port, creating users,
+  managing permissions.
+- **`minishell` tester**: patched a community tester to add detailed logs, beyond a plain OK/KO.
+
+---
+
+### Quick access to my projects
 
 <details>
-<summary>🎓 <b>42</b> : Projets liés au cursus exigeant de l'école 42</summary>
+<summary>🎓 <b>42</b>: curriculum projects</summary>
 <br>
 
-  <details>
-  <summary><b>Webserv</b></summary>
-
-<a href="https://github.com/RaphyStoll/webserv"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub Webserv" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2Fwebserv&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Projet ayant pour but de développer un serveur HTTP en C++ (norme C++98) depuis zéro, en s'inspirant
-du fonctionnement de serveurs web tels que NGINX ou Apache.
-
-  </details>
-
 <details>
-<summary>Piscine CPP</summary>
+<summary><b>Webserv</b></summary>
+<br>
 
-<a href="https://github.com/RaphyStoll/cpp"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub CPP" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2Fcpp&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+<a href="https://github.com/RaphyStoll/webserv"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub webserv" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3Awebserv&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
 
-Dix projets progressifs pour concevoir des programmes robustes en C++98. Un passage obligé pour
-maîtriser l'encapsulation, le polymorphisme, et l'utilisation de la STL depuis zéro.
+HTTP server written from scratch in C++98, modelled on how NGINX works: config parsing, non-blocking I/O, CGI.
+
+</details>
+<details>
+<summary><b>Inception</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/Inception"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Inception" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3AInception&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+Complete Docker infrastructure (Nginx, WordPress, MariaDB) in isolated containers, orchestrated with Docker Compose.
+
+</details>
+<details>
+<summary><b>Cub3d</b></summary>
+<br>
+
+<a href="https://github.com/AzraeDomilite/cub3D"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub cub3D" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3Acub3D&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+3D raycasting engine in C, with anti-aliasing and binary audio file playback through OpenAL.
+
+</details>
+<details>
+<summary><b>Piscine CPP</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/Cpp"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Cpp" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3ACpp&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+Ten progressive C++98 modules: encapsulation, polymorphism, templates and the STL.
+
+</details>
+<details>
+<summary><b>Minishell</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/miniShell"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub miniShell" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3AminiShell&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+A UNIX shell rebuilt in C: parsing, pipes, redirections, signals and builtins.
+
+</details>
+<details>
+<summary><b>Philosophers</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/Philosophers"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Philosophers" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3APhilosophers&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+The dining philosophers problem: threads, mutexes and synchronisation with no data race or deadlock.
+
+</details>
+<details>
+<summary><b>Netpractice</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/netpractice"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub netpractice" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3Anetpractice&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+Solving network layouts: subnetting and static routing.
+
+</details>
+<details>
+<summary><b>Push_swap</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/push_swap"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub push_swap" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3Apush_swap&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+Sorting data with a limited instruction set across two stacks: algorithmic complexity and optimisation.
+
+</details>
+<details>
+<summary><b>Pipex</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/Pipex"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pipex" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3APipex&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+UNIX pipes rebuilt between commands running in child processes.
+
+</details>
+<details>
+<summary><b>So_long</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/soLong"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub soLong" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3AsoLong&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+Top-down 2D game: map parsing, pathfinding and graphical event handling.
+
+</details>
+<details>
+<summary><b>ft_printf</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/Printf"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Printf" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3APrintf&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+A rewrite of printf in C: variadic arguments and format string parsing.
+
+</details>
+<details>
+<summary><b>Get_next_line</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/Get_next_line"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Get_next_line" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3AGet_next_line&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+Reading a file descriptor line by line: static variables and buffer handling.
+
+</details>
+<details>
+<summary><b>Libft</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/Libft"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Libft" /></a>
+![TIME](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Finterval%3Aall_time%2Fproject%3ALibft&style=for-the-badge&label=TIME&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
+
+The first 42 project: recoding part of libc. Strings, pointers and memory management.
 
 </details>
 
-<details>
-  <summary><b>Inception</b></summary>
-
-<a href="https://github.com/RaphyStoll/Inception"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub Inception" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2FInception&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Projet ayant pour but de développer un serveur HTTP en C++ (norme C++98) depuis zéro, en s'inspirant
-du fonctionnement de serveurs web tels que NGINX ou Apache.
-
-  </details>
-
-  <details>
-  <summary><b>Cub3d</b></summary>
-
-<a href="https://github.com/AzraeDomilite/cub3D"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub cub3d" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2cub3D&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Création d'un moteur graphique 3D par raycasting en C. Le projet intègre une gestion de
-l'anti-aliasing et une manipulation de fichiers audio binaires avec OpenAL et bien d'autres.
-
-  </details>
-
- <details>
-  <summary><b>Netpractice</b></summary>
-
-<a href="https://github.com/RaphyStoll/netpractice"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub netpractice" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2netpractice&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Résolution d'architectures réseaux pour comprendre le flux de données sous-jacent. Focus sur la
-segmentation de réseaux (subnetting) et le routage statique.
-
-  </details>
- <details>
-  <summary><b>Push_swap</b></summary>
-
-<a href="https://github.com/RaphyStoll/push_swap"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub push_swap" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2push_swap&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Tri de données algorithmique utilisant un set d'instructions limité entre deux piles. Parfait pour
-appréhender la complexité algorithmique (Big O) et l'optimisation des performances.
-
-  </details>
-  <details>
-  <summary><b>Pipex</b></summary>
-
-<a href="https://github.com/RaphyStoll/Pipex"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub Pipex" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2Pipex&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Découverte de la mécanique interne d'UNIX en recréant les tuyaux de communication (pipes) entre
-différentes commandes exécutées dans des processus enfants.
-
-  </details>
-  <details>
-  <summary><b>So_long</b></summary>
-
-<a href="https://github.com/RaphyStoll/soLong"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub soLong" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2soLong&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Création d'un jeu 2D vu de dessus. Un projet idéal pour appréhender le parsing matriciel,
-l'algorithme de pathfinding et la gestion des événements graphiques.
-
-  </details>
-  <details>
-  <summary><b>ft_printf</b></summary>
-
-<a href="https://github.com/RaphyStoll/printf"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub printf" /></a>
-![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2printf&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Reproduction de la célèbre fonction printf en C. Ce projet introduit l'utilisation des arguments
-variadiques et le parsing approfondi de chaînes de caractères.
-
-  </details>
-  <details>
-  <summary><b>Get_next_line
-</b></summary>
-
-<a href="https://github.com/RaphyStoll/Get_next_line
-"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub Get_next_line
-" /></a> ![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2Get_next_line&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Développement d'un utilitaire très pratique de lecture ligne par ligne. Ce projet introduit le
-concept critique des variables statiques et de la manipulation de buffers.
-
-  </details>
-  <details>
-  <summary><b>Born2Beroot</b></summary>
-
-<a href="https://github.com/RaphyStoll/Born2Beroot
-"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub Born2Beroot
-" /></a> ![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2Born2Beroot&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Tri de données algorithmique utilisant un set d'instructions limité entre deux piles. Parfait pour
-appréhender la complexité algorithmique (Big O) et l'optimisation des performances.
-
-  </details>
-  <details>
-  <summary><b>Libft</b></summary>
-
-<a href="https://github.com/RaphyStoll/Libft
-"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Bouton GitHub Libft
-" /></a> ![Temps passé](https://img.shields.io/endpoint?url=https%3A%2F%2Fwakapi.return0.ch%2Fapi%2Fcompat%2Fshields%2Fv1%2FRaphyStoll%2Fproject%2Libft&style=for-the-badge&label=TEMPS&color=181717&labelColor=181717&logo=wakatime&logoColor=white)
-
-Premier projet de 42 consistant à recoder une bibliothèque C standard (libc). Il pose les bases
-indispensables en manipulation de chaînes, pointeurs et gestion mémoire.
-  </details>
 <br>
 </details>
 
 <details>
-<summary>🚀 <b>Perso</b> : Mes projets personnels majeurs</summary>
+<summary>🚀 <b>Personal</b>: my own projects</summary>
 <br>
-<img src="https://img.shields.io/badge/STATUS-WORK_IN_PROGRESS-F1C40F?style=for-the-badge&logo=github" alt="WIP" />
 
+<details>
+<summary><b>lorem-infini</b></summary>
+<br>
+
+<a href="https://github.com/RaphyStoll/lorem-infini"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub lorem-infini" /></a>
+
+Unlimited-size lorem ipsum generator running entirely client-side: a Web Worker streams the output
+to disk, so memory stays constant whatever size you ask for (TypeScript).
+
+</details>
+<br>
 </details>
 
 <details>
-<summary>🕹️ <b>Side Quest</b> : Petits projets personnels</summary>
+<summary>📦 <b>Other</b>: tutorials and scripts</summary>
 <br>
-<img src="https://img.shields.io/badge/STATUS-WORK_IN_PROGRESS-F1C40F?style=for-the-badge&logo=github" alt="WIP" />
-  </details>
 
 <details>
-<summary>📦 <b>Autre</b> : Tutoriels, scripts divers et contributions</summary>
+<summary><b>vps_tuto</b></summary>
 <br>
-<img src="https://img.shields.io/badge/STATUS-WORK_IN_PROGRESS-F1C40F?style=for-the-badge&logo=github" alt="WIP" />
-  </details>
+
+<a href="https://github.com/RaphyStoll/vps_tuto"><img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub vps_tuto" /></a>
+
+Step-by-step guide to securing a freshly installed VPS (in French).
+
+</details>
+<br>
+</details>
 
 ---
